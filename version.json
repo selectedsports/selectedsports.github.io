@@ -1,0 +1,14 @@
+{
+  "version": "1.2.8",
+  "latestVersion": "1.2.8",
+  "versionCode": 14,
+  "minVersionCode": 12,
+  "minVersion": "1.2.6",
+  "v": 1795100000000,
+  "webV": 1796396000000,
+  "forceUpdate": false,
+  "title": "App Update Available",
+  "message": "Selected Sports v1.2.8 is live with The Night Stadium theme, configurable squad sizes per team, Captains List management, and auction enhancements.",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.selectedsports.app",
+  "apkUrl": "https://selectedsports.in/app-release.apk"
+}
