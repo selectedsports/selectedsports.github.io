@@ -1,0 +1,14 @@
+{
+  "version": "1.2.9",
+  "latestVersion": "1.2.9",
+  "versionCode": 15,
+  "minVersionCode": 12,
+  "minVersion": "1.2.6",
+  "v": 1796900000000,
+  "webV": 1796996800000,
+  "forceUpdate": false,
+  "title": "App Update Available",
+  "message": "Selected Sports v1.2.9 is live with unified internal match squads, auction points tracker & randomizer, instant match updates, match cancellation alerts, and Google Pay / UPI settlement.",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.selectedsports.app",
+  "apkUrl": "https://selectedsports.in/app-release.apk"
+}
