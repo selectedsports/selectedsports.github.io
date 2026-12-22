@@ -1,0 +1,15 @@
+{
+  "version": "1.3.0",
+  "latestVersion": "1.3.0",
+  "versionCode": 16,
+  "minVersionCode": 12,
+  "minVersion": "1.2.6",
+  "v": 1796900000000,
+  "webV": 1797964409389,
+  "forceUpdate": false,
+  "forceBundleUpdate": true,
+  "title": "App Update Available",
+  "message": "Selected Sports v1.3.0 is live with instant match cancellation & WhatsApp alerts, live auction Undo/Reassign & unlimited rounds, Team Match Randomizer, redesigned live auction broadcast, and seamless Play Store invite handling.",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.selectedsports.app",
+  "apkUrl": "https://selectedsports.in/app-release.apk"
+}
