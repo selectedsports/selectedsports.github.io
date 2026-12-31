@@ -1,0 +1,1 @@
+async function r({title:t="Selected Sports",text:n="",onCopied:s=null}={}){const e=String(n||"").trim();return e&&typeof window<"u"?(window.dispatchEvent(new CustomEvent("ss:open-share-sheet",{detail:{title:t,text:e,onCopied:s}})),!0):!1}export{r as s};
